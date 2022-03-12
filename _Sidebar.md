@@ -14,7 +14,7 @@
 [衛浴](https://github.com/rossen1020/-/wiki/房租#衛浴)  
 [廚房](https://github.com/rossen1020/-/wiki/房租#廚房)  
 [噪音](https://github.com/rossen1020/-/wiki/房租#噪音)  
-[收費方式：重要!!](https://github.com/rossen1020/-/wiki/房租#收費方式：(重要))  
+[收費方式：重要!!](https://github.com/rossen1020/-/wiki/房租#收費方式)  
 [費用](https://github.com/rossen1020/-/wiki/房租#費用)  
 [電費](https://github.com/rossen1020/-/wiki/房租#電費)  
 [水費](https://github.com/rossen1020/-/wiki/房租#水費)  
